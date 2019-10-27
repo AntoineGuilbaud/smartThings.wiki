@@ -1,6 +1,6 @@
 The Gateway Mode Device will let you control the Neviweb Home/Away modes from Smartthings.
 
-This How-To assumes the official Sinope devices and SmartApp are already installed, by following the steps here:
+This How-To assumes you already have a working installation of the official Sinope devices and SmartApp, by following the steps here:
 [Offical Sinope Installation Guide](https://github.com/sinopetechnologies/smartThings/blob/master/readme.md)
 
 
