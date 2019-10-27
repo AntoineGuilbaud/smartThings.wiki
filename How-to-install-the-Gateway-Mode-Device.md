@@ -8,7 +8,8 @@ This How-To assumes you already have a working installation of the official Sino
 Log on : smartthings API
 * Click on "My Device Handlers"
 * Click on "Create New Device Handler"
-* Click on "From Code and add the gateway mode device handler: [driver_device_gateway_mode.groovy](https://github.com/AntoineGuilbaud/smartThings/blob/master/driver_device_gateway_mode.groovy)
+* Click on "From Code and add the gateway mode device handler: 
+[driver_device_gateway_mode.groovy](https://github.com/AntoineGuilbaud/smartThings/blob/master/driver_device_gateway_mode.groovy)
 ### Add the gateway mode device.
 * Log on : smartthings API
 * Click on "My Devices" and "New Device"
